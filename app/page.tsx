@@ -1,4 +1,4 @@
-import Navbar from "@/components/Navbar";
+﻿import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import FAQSection from "@/components/FAQSection";
 import Link from "next/link";
@@ -98,21 +98,21 @@ const faqItems = [
 function colorClasses(color: string) {
   if (color === "violet") {
     return {
-      border: "border-[#9333ea]/18 hover:border-[#9333ea]/50",
-      iconBg: "bg-[#9333ea]/10 text-[#9333ea]",
-      badge: "bg-[#9333ea]/10 text-[#9333ea] font-semibold",
-      tag: "bg-[#9333ea]/08 text-[#9333ea] border border-[#9333ea]/20",
-      arrow: "text-[#9333ea]",
-      accent: "from-[#9333ea] to-[#6c3fc5]",
+      border: "border-[#5ca834]/18 hover:border-[#5ca834]/50",
+      iconBg: "bg-[#5ca834]/10 text-[#5ca834]",
+      badge: "bg-[#5ca834]/10 text-[#5ca834] font-semibold",
+      tag: "bg-[#5ca834]/08 text-[#5ca834] border border-[#5ca834]/20",
+      arrow: "text-[#5ca834]",
+      accent: "from-[#5ca834] to-[#1e5f74]",
     };
   }
   return {
-    border: "border-[#6c3fc5]/18 hover:border-[#6c3fc5]/50",
-    iconBg: "bg-[#6c3fc5]/10 text-[#6c3fc5]",
-    badge: "bg-[#6c3fc5]/10 text-[#6c3fc5] font-semibold",
-    tag: "bg-[#6c3fc5]/08 text-[#6c3fc5] border border-[#6c3fc5]/20",
-    arrow: "text-[#6c3fc5]",
-    accent: "from-[#6c3fc5] to-[#9333ea]",
+    border: "border-[#1e5f74]/18 hover:border-[#1e5f74]/50",
+    iconBg: "bg-[#1e5f74]/10 text-[#1e5f74]",
+    badge: "bg-[#1e5f74]/10 text-[#1e5f74] font-semibold",
+    tag: "bg-[#1e5f74]/08 text-[#1e5f74] border border-[#1e5f74]/20",
+    arrow: "text-[#1e5f74]",
+    accent: "from-[#1e5f74] to-[#5ca834]",
   };
 }
 
@@ -126,13 +126,13 @@ export default function HomePage() {
         {/* Dot grid */}
         <div className="hero-pattern absolute inset-0 z-0 pointer-events-none" />
         {/* Orb top-right */}
-        <div className="pointer-events-none absolute -top-32 -right-20 w-[480px] h-[480px] rounded-full bg-[#6c3fc5]/10 blur-[110px]" />
+        <div className="pointer-events-none absolute -top-32 -right-20 w-[480px] h-[480px] rounded-full bg-[#1e5f74]/10 blur-[110px]" />
         {/* Orb bottom-left */}
-        <div className="pointer-events-none absolute bottom-0 -left-20 w-[280px] h-[280px] bg-[#9333ea]/08 blur-[90px]" />
+        <div className="pointer-events-none absolute bottom-0 -left-20 w-[280px] h-[280px] bg-[#5ca834]/08 blur-[90px]" />
 
         <div className="relative z-10 max-w-5xl mx-auto text-center">
           {/* Badge */}
-          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white border border-[#6c3fc5]/20 shadow-sm text-[#6c3fc5] text-xs font-bold mb-6">
+          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white border border-[#1e5f74]/20 shadow-sm text-[#1e5f74] text-xs font-bold mb-6">
             ✦ 5 Free Tools · No Signup · Works Offline
           </div>
 
@@ -151,13 +151,13 @@ export default function HomePage() {
           <div className="flex flex-wrap gap-3 justify-center">
             <Link
               href="#tools"
-              className="btn-purple px-8 py-4 rounded-2xl text-base font-bold shadow-lg shadow-[#6c3fc5]/25 hover:shadow-xl transition-all inline-flex items-center gap-2"
+              className="btn-purple px-8 py-4 rounded-2xl text-base font-bold shadow-lg shadow-[#1e5f74]/25 hover:shadow-xl transition-all inline-flex items-center gap-2"
             >
               Explore Tools <ArrowRight size={18} />
             </Link>
             <Link
               href="#how-it-works"
-              className="border border-slate-200 text-slate-600 hover:border-[#6c3fc5]/40 hover:text-[#6c3fc5] px-8 py-4 rounded-2xl text-base font-semibold bg-white transition-all inline-flex items-center gap-2"
+              className="border border-slate-200 text-slate-600 hover:border-[#1e5f74]/40 hover:text-[#1e5f74] px-8 py-4 rounded-2xl text-base font-semibold bg-white transition-all inline-flex items-center gap-2"
             >
               See How It Works
             </Link>
@@ -167,7 +167,7 @@ export default function HomePage() {
           <div className="mt-12 flex flex-wrap justify-center gap-x-8 gap-y-3">
             {["5 Text Tools", "No Data Collected", "100% Free Forever", "Works Offline"].map((item) => (
               <span key={item} className="flex items-center gap-2 text-sm text-slate-500">
-                <span className="w-1.5 h-1.5 rounded-full bg-[#9333ea] inline-block" />
+                <span className="w-1.5 h-1.5 rounded-full bg-[#5ca834] inline-block" />
                 {item}
               </span>
             ))}
@@ -176,8 +176,8 @@ export default function HomePage() {
       </section>
 
       {/* ── SECTION 2: STATS ── */}
-      <section className="bg-[#f1edf9] border-y border-[#6c3fc5]/12 py-10 px-6">
-        <div className="max-w-5xl mx-auto grid grid-cols-2 lg:grid-cols-4 divide-x divide-[#6c3fc5]/12">
+      <section className="bg-[#eaf6f4] border-y border-[#1e5f74]/12 py-10 px-6">
+        <div className="max-w-5xl mx-auto grid grid-cols-2 lg:grid-cols-4 divide-x divide-[#1e5f74]/12">
           {[
             { icon: <Sparkles size={20} />, num: "5", label: "Text Tools" },
             { icon: <Shield size={20} />, num: "0", label: "Data Collected" },
@@ -185,8 +185,8 @@ export default function HomePage() {
             { icon: <Zap size={20} />, num: "<1s", label: "Instant Results" },
           ].map(({ icon, num, label }) => (
             <div key={label} className="flex flex-col items-center gap-1 py-4 px-6 text-center">
-              <span className="text-[#6c3fc5] mb-1">{icon}</span>
-              <span className="text-4xl font-black text-[#6c3fc5]">{num}</span>
+              <span className="text-[#1e5f74] mb-1">{icon}</span>
+              <span className="text-4xl font-black text-[#1e5f74]">{num}</span>
               <span className="text-sm text-slate-500">{label}</span>
             </div>
           ))}
@@ -198,7 +198,7 @@ export default function HomePage() {
         <div className="max-w-5xl mx-auto">
           {/* Section header */}
           <div className="text-center mb-14">
-            <span className="text-xs font-bold text-[#6c3fc5] bg-[#6c3fc5]/08 px-4 py-1.5 rounded-full uppercase tracking-widest mb-4 inline-block">
+            <span className="text-xs font-bold text-[#1e5f74] bg-[#1e5f74]/08 px-4 py-1.5 rounded-full uppercase tracking-widest mb-4 inline-block">
               All Tools
             </span>
             <h2 className="text-4xl font-extrabold text-slate-900 mb-4">Five Tools. Zero Friction.</h2>
@@ -249,10 +249,10 @@ export default function HomePage() {
       </section>
 
       {/* ── SECTION 4: HOW IT WORKS ── */}
-      <section id="how-it-works" className="bg-[#f1edf9] py-24 px-6">
+      <section id="how-it-works" className="bg-[#eaf6f4] py-24 px-6">
         <div className="max-w-5xl mx-auto">
           <div className="text-center mb-14">
-            <span className="text-xs font-bold text-[#6c3fc5] bg-[#6c3fc5]/08 px-4 py-1.5 rounded-full uppercase tracking-widest mb-4 inline-block">
+            <span className="text-xs font-bold text-[#1e5f74] bg-[#1e5f74]/08 px-4 py-1.5 rounded-full uppercase tracking-widest mb-4 inline-block">
               How It Works
             </span>
             <h2 className="text-4xl font-extrabold text-slate-900 mb-4">Get Results in Seconds</h2>
@@ -282,7 +282,7 @@ export default function HomePage() {
             ].map(({ num, Icon, title, desc }) => (
               <div key={num} className="flex flex-col items-center gap-4 text-center">
                 <div className="step-num">{num}</div>
-                <div className="w-10 h-10 rounded-xl bg-[#6c3fc5]/10 text-[#6c3fc5] flex items-center justify-center">
+                <div className="w-10 h-10 rounded-xl bg-[#1e5f74]/10 text-[#1e5f74] flex items-center justify-center">
                   <Icon size={20} />
                 </div>
                 <h3 className="font-bold text-slate-800 text-base">{title}</h3>
@@ -297,7 +297,7 @@ export default function HomePage() {
       <section className="bg-white py-24 px-6">
         <div className="max-w-5xl mx-auto">
           <div className="text-center mb-14">
-            <span className="text-xs font-bold text-[#6c3fc5] bg-[#6c3fc5]/08 px-4 py-1.5 rounded-full uppercase tracking-widest mb-4 inline-block">
+            <span className="text-xs font-bold text-[#1e5f74] bg-[#1e5f74]/08 px-4 py-1.5 rounded-full uppercase tracking-widest mb-4 inline-block">
               For Everyone
             </span>
             <h2 className="text-4xl font-extrabold text-slate-900 mb-4">Who Uses TextCraft?</h2>
@@ -338,10 +338,10 @@ export default function HomePage() {
       </section>
 
       {/* ── SECTION 6: WRITING REFERENCE ── */}
-      <section className="bg-[#f1edf9] py-20 px-6">
+      <section className="bg-[#eaf6f4] py-20 px-6">
         <div className="max-w-5xl mx-auto">
           <div className="text-center mb-14">
-            <span className="text-xs font-bold text-[#6c3fc5] bg-[#6c3fc5]/08 px-4 py-1.5 rounded-full uppercase tracking-widest mb-4 inline-block">
+            <span className="text-xs font-bold text-[#1e5f74] bg-[#1e5f74]/08 px-4 py-1.5 rounded-full uppercase tracking-widest mb-4 inline-block">
               Reference
             </span>
             <h2 className="text-4xl font-extrabold text-slate-900 mb-4">Writing Word Count Reference</h2>
@@ -362,8 +362,8 @@ export default function HomePage() {
                   <span className="text-2xl">{emoji}</span>
                   <span className="font-bold text-slate-800 text-sm">{type}</span>
                 </div>
-                <div className="text-2xl font-black text-[#6c3fc5] mb-1">{count}</div>
-                <div className="inline-block text-xs bg-[#6c3fc5]/08 text-[#6c3fc5] font-semibold px-2.5 py-0.5 rounded-full mb-2">{badge}</div>
+                <div className="text-2xl font-black text-[#1e5f74] mb-1">{count}</div>
+                <div className="inline-block text-xs bg-[#1e5f74]/08 text-[#1e5f74] font-semibold px-2.5 py-0.5 rounded-full mb-2">{badge}</div>
                 <div className="text-xs text-slate-400">{note}</div>
               </div>
             ))}
@@ -375,7 +375,7 @@ export default function HomePage() {
       <section className="bg-white py-20 px-6">
         <div className="max-w-5xl mx-auto">
           <div className="text-center mb-14">
-            <span className="text-xs font-bold text-[#6c3fc5] bg-[#6c3fc5]/08 px-4 py-1.5 rounded-full uppercase tracking-widest mb-4 inline-block">
+            <span className="text-xs font-bold text-[#1e5f74] bg-[#1e5f74]/08 px-4 py-1.5 rounded-full uppercase tracking-widest mb-4 inline-block">
               Why TextCraft
             </span>
             <h2 className="text-4xl font-extrabold text-slate-900 mb-4">Simple, Fast, and Private</h2>
@@ -391,8 +391,8 @@ export default function HomePage() {
               { Icon: Check, title: "Free Forever", desc: "No free trial, no premium tier, no limits. TextCraft is and always will be free." },
               { Icon: Code2, title: "Developer Friendly", desc: "camelCase, snake_case, kebab-case and more — every naming convention developers use." },
             ].map(({ Icon, title, desc }) => (
-              <div key={title} className="border border-[#6c3fc5]/12 rounded-2xl p-6 bg-white hover:border-[#6c3fc5]/30 hover:shadow-md transition-all">
-                <div className="w-10 h-10 rounded-xl bg-[#6c3fc5]/08 text-[#6c3fc5] flex items-center justify-center mb-4">
+              <div key={title} className="border border-[#1e5f74]/12 rounded-2xl p-6 bg-white hover:border-[#1e5f74]/30 hover:shadow-md transition-all">
+                <div className="w-10 h-10 rounded-xl bg-[#1e5f74]/08 text-[#1e5f74] flex items-center justify-center mb-4">
                   <Icon size={20} />
                 </div>
                 <h3 className="font-bold text-slate-800 text-base mb-2">{title}</h3>
@@ -404,10 +404,10 @@ export default function HomePage() {
       </section>
 
       {/* ── SECTION 8: FAQ ── */}
-      <section className="bg-[#f1edf9] py-24 px-6">
+      <section className="bg-[#eaf6f4] py-24 px-6">
         <div className="max-w-3xl mx-auto">
           <div className="text-center mb-12">
-            <span className="text-xs font-bold text-[#6c3fc5] bg-[#6c3fc5]/08 px-4 py-1.5 rounded-full uppercase tracking-widest mb-4 inline-block">
+            <span className="text-xs font-bold text-[#1e5f74] bg-[#1e5f74]/08 px-4 py-1.5 rounded-full uppercase tracking-widest mb-4 inline-block">
               FAQ
             </span>
             <h2 className="text-4xl font-extrabold text-slate-900 mb-4">Frequently Asked Questions</h2>
@@ -432,7 +432,7 @@ export default function HomePage() {
           <div className="flex flex-wrap gap-4 justify-center">
             <Link
               href="#tools"
-              className="bg-white text-[#6c3fc5] font-bold px-8 py-4 rounded-2xl hover:bg-white/95 transition-all inline-flex items-center gap-2 shadow-lg"
+              className="bg-white text-[#1e5f74] font-bold px-8 py-4 rounded-2xl hover:bg-white/95 transition-all inline-flex items-center gap-2 shadow-lg"
             >
               Try TextCraft Free <ArrowRight size={18} />
             </Link>

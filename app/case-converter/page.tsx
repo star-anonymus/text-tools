@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 import { useState } from "react";
 import { Copy, Trash2 } from "lucide-react";
 import toast from "react-hot-toast";
@@ -81,13 +81,13 @@ export default function CaseConverter() {
                 const result = fn(input);
                 return (
                   <div key={label} className={`rounded-xl border p-4 ${
-                    color === "purple" ? "border-[#6c3fc5]/20 bg-white" : "border-[#9333ea]/20 bg-white"
+                    color === "purple" ? "border-[#1e5f74]/20 bg-white" : "border-[#5ca834]/20 bg-white"
                   }`}>
                     <div className="flex items-center justify-between mb-2">
                       <span className={`text-xs font-semibold px-2.5 py-1 rounded-full ${
                         color === "purple"
-                          ? "bg-[#6c3fc5]/10 text-[#6c3fc5]"
-                          : "bg-[#9333ea]/10 text-[#9333ea]"
+                          ? "bg-[#1e5f74]/10 text-[#1e5f74]"
+                          : "bg-[#5ca834]/10 text-[#5ca834]"
                       }`}>{label}</span>
                       <button onClick={() => copyResult(result, label)}
                         className="flex items-center gap-1 text-xs text-slate-400 hover:text-slate-700 transition-colors">
@@ -102,7 +102,7 @@ export default function CaseConverter() {
           )}
 
           {!input && (
-            <div className="rounded-xl border border-dashed border-[#6c3fc5]/25 p-12 text-center text-slate-400">
+            <div className="rounded-xl border border-dashed border-[#1e5f74]/25 p-12 text-center text-slate-400">
               Type something above to see all case variants here
             </div>
           )}

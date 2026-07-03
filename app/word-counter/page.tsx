@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 import { useState, useMemo } from "react";
 import { Copy, Trash2, Hash, Clock, AlignLeft, BookOpen } from "lucide-react";
 import toast from "react-hot-toast";
@@ -51,11 +51,11 @@ export default function WordCounter() {
             ].map(({ icon: Icon, label, value, color }) => (
               <div key={label} className={`rounded-xl border p-4 text-center ${
                 color === "purple"
-                  ? "border-[#6c3fc5]/20 bg-[#6c3fc5]/05"
-                  : "border-[#9333ea]/20 bg-[#9333ea]/05"
+                  ? "border-[#1e5f74]/20 bg-[#1e5f74]/05"
+                  : "border-[#5ca834]/20 bg-[#5ca834]/05"
               }`}>
-                <Icon size={16} className={`mx-auto mb-1 ${color === "purple" ? "text-[#6c3fc5]" : "text-[#9333ea]"}`} />
-                <div className={`text-2xl font-bold ${color === "purple" ? "text-[#6c3fc5]" : "text-[#9333ea]"}`}>{value}</div>
+                <Icon size={16} className={`mx-auto mb-1 ${color === "purple" ? "text-[#1e5f74]" : "text-[#5ca834]"}`} />
+                <div className={`text-2xl font-bold ${color === "purple" ? "text-[#1e5f74]" : "text-[#5ca834]"}`}>{value}</div>
                 <div className="text-xs text-slate-500 mt-0.5">{label}</div>
               </div>
             ))}
@@ -81,7 +81,7 @@ export default function WordCounter() {
 
           {/* Keyword density */}
           {stats.words > 0 && (
-            <div className="mt-6 rounded-xl border border-[#6c3fc5]/15 bg-white p-5">
+            <div className="mt-6 rounded-xl border border-[#1e5f74]/15 bg-white p-5">
               <h2 className="font-semibold text-slate-800 mb-3 text-sm">Top Keywords</h2>
               <div className="flex flex-wrap gap-2">
                 {Object.entries(

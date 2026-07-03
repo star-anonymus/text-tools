@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 import { useState, useMemo } from "react";
 import { Copy, Trash2, ArrowDownUp } from "lucide-react";
 import toast from "react-hot-toast";
@@ -71,11 +71,11 @@ export default function DuplicateRemover() {
               <button key={label} onClick={toggle}
                 className={`flex items-center gap-2 px-4 py-2 rounded-lg text-sm font-medium border transition-all ${
                   state
-                    ? "border-[#6c3fc5] bg-[#6c3fc5]/10 text-[#6c3fc5]"
-                    : "border-slate-200 bg-white text-slate-500 hover:border-[#6c3fc5]/40"
+                    ? "border-[#1e5f74] bg-[#1e5f74]/10 text-[#1e5f74]"
+                    : "border-slate-200 bg-white text-slate-500 hover:border-[#1e5f74]/40"
                 }`}>
                 <span className={`w-4 h-4 rounded border-2 flex items-center justify-center shrink-0 ${
-                  state ? "border-[#6c3fc5] bg-[#6c3fc5]" : "border-slate-300"
+                  state ? "border-[#1e5f74] bg-[#1e5f74]" : "border-slate-300"
                 }`}>
                   {state && <span className="text-white text-[10px] font-bold">✓</span>}
                 </span>
@@ -107,7 +107,7 @@ export default function DuplicateRemover() {
               <div className="flex items-center justify-between mb-2">
                 <label className="text-sm font-semibold text-slate-700">Output</label>
                 <button onClick={copy}
-                  className="flex items-center gap-1.5 text-xs font-semibold text-[#6c3fc5] hover:text-[#7c4fd5] transition-colors">
+                  className="flex items-center gap-1.5 text-xs font-semibold text-[#1e5f74] hover:text-[#1a5266] transition-colors">
                   <Copy size={13} /> Copy result
                 </button>
               </div>

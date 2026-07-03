@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 import { useState, useMemo } from "react";
 import { Copy, Trash2 } from "lucide-react";
 import toast from "react-hot-toast";
@@ -62,12 +62,12 @@ export default function WhitespaceCleaner() {
               <button key={id} onClick={() => toggle(id)}
                 className={`text-left p-4 rounded-xl border transition-all ${
                   enabled.has(id)
-                    ? "border-[#6c3fc5] bg-[#6c3fc5]/08 text-[#6c3fc5]"
-                    : "border-slate-200 bg-white text-slate-600 hover:border-[#6c3fc5]/30"
+                    ? "border-[#1e5f74] bg-[#1e5f74]/08 text-[#1e5f74]"
+                    : "border-slate-200 bg-white text-slate-600 hover:border-[#1e5f74]/30"
                 }`}>
                 <div className="flex items-start gap-3">
                   <span className={`w-5 h-5 rounded-md border-2 flex items-center justify-center shrink-0 mt-0.5 ${
-                    enabled.has(id) ? "border-[#6c3fc5] bg-[#6c3fc5]" : "border-slate-300"
+                    enabled.has(id) ? "border-[#1e5f74] bg-[#1e5f74]" : "border-slate-300"
                   }`}>
                     {enabled.has(id) && <span className="text-white text-[11px] font-bold">✓</span>}
                   </span>
@@ -116,7 +116,7 @@ export default function WhitespaceCleaner() {
               <div className="flex items-center justify-between mb-2">
                 <label className="text-sm font-semibold text-slate-700">Cleaned Output</label>
                 <button onClick={copy}
-                  className="flex items-center gap-1.5 text-xs font-semibold text-[#6c3fc5] hover:text-[#7c4fd5]">
+                  className="flex items-center gap-1.5 text-xs font-semibold text-[#1e5f74] hover:text-[#1a5266]">
                   <Copy size={13} /> Copy
                 </button>
               </div>

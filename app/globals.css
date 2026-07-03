@@ -1,11 +1,11 @@
-@import "tailwindcss";
+﻿@import "tailwindcss";
 
 :root {
   --font-inter: "Inter", sans-serif;
-  --brand-purple: #6c3fc5;
-  --brand-purple-hover: #7c4fd5;
-  --brand-violet: #9333ea;
-  --brand-indigo: #4f46e5;
+  --brand-purple: #1e5f74;
+  --brand-purple-hover: #1a5266;
+  --brand-violet: #5ca834;
+  --brand-indigo: #1e5f74;
 }
 
 html { scroll-behavior: smooth; }
@@ -14,24 +14,24 @@ body { font-family: var(--font-inter); }
 ::selection { background: var(--brand-purple); color: #fff; }
 
 ::-webkit-scrollbar { width: 6px; }
-::-webkit-scrollbar-track { background: #f1edf9; }
+::-webkit-scrollbar-track { background: #eaf6f4; }
 ::-webkit-scrollbar-thumb { background: var(--brand-purple); border-radius: 3px; }
 
 .gradient-text {
-  background: linear-gradient(135deg, #6c3fc5, #9333ea, #4f46e5);
+  background: linear-gradient(135deg, #1e5f74, #5ca834, #1e5f74);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
 }
 
-.section-alt { background: #f1edf9; }
+.section-alt { background: #eaf6f4; }
 
 .tool-card {
   transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
 }
 .tool-card:hover {
   transform: translateY(-3px);
-  box-shadow: 0 12px 36px rgba(108, 63, 197, 0.14);
+  box-shadow: 0 12px 36px rgba(30, 95, 116, 0.14);
 }
 
 .card-shadow {
@@ -42,7 +42,7 @@ body { font-family: var(--font-inter); }
 .textarea-base {
   width: 100%;
   resize: vertical;
-  border: 1.5px solid rgba(108,63,197,0.2);
+  border: 1.5px solid rgba(30,95,116,0.2);
   border-radius: 12px;
   padding: 14px 16px;
   font-size: 14px;
@@ -55,7 +55,7 @@ body { font-family: var(--font-inter); }
 }
 .textarea-base:focus {
   border-color: var(--brand-purple);
-  box-shadow: 0 0 0 3px rgba(108,63,197,0.1);
+  box-shadow: 0 0 0 3px rgba(30,95,116,0.1);
 }
 
 .btn-purple {
@@ -75,11 +75,11 @@ body { font-family: var(--font-inter); }
 .btn-outline {
   background: transparent;
   color: var(--brand-purple);
-  border: 1.5px solid rgba(108,63,197,0.35);
+  border: 1.5px solid rgba(30,95,116,0.35);
   transition: background 0.2s, border-color 0.2s;
 }
 .btn-outline:hover:not(:disabled) {
-  background: rgba(108,63,197,0.06);
+  background: rgba(30,95,116,0.06);
   border-color: var(--brand-purple);
 }
 
@@ -91,45 +91,45 @@ body { font-family: var(--font-inter); }
   border-radius: 99px;
   font-size: 13px;
   font-weight: 600;
-  background: rgba(108,63,197,0.08);
+  background: rgba(30,95,116,0.08);
   color: var(--brand-purple);
-  border: 1px solid rgba(108,63,197,0.2);
+  border: 1px solid rgba(30,95,116,0.2);
 }
 
 /* === Professional layout additions === */
 .hero-pattern {
-  background-image: radial-gradient(rgba(108,63,197,0.065) 1px, transparent 1px);
+  background-image: radial-gradient(rgba(30,95,116,0.065) 1px, transparent 1px);
   background-size: 28px 28px;
 }
 .step-num {
   width: 52px; height: 52px; border-radius: 9999px;
-  background: linear-gradient(135deg, #6c3fc5, #9333ea);
+  background: linear-gradient(135deg, #1e5f74, #5ca834);
   color: white; font-size: 20px; font-weight: 800;
   display: flex; align-items: center; justify-content: center;
-  box-shadow: 0 4px 16px rgba(108,63,197,0.35);
+  box-shadow: 0 4px 16px rgba(30,95,116,0.35);
   flex-shrink: 0;
 }
 .persona-card {
-  border: 1.5px solid rgba(108,63,197,0.14);
+  border: 1.5px solid rgba(30,95,116,0.14);
   border-radius: 20px; padding: 28px; background: white;
   transition: all 0.25s;
   text-align: center;
 }
 .persona-card:hover {
-  border-color: rgba(108,63,197,0.4);
-  box-shadow: 0 8px 28px rgba(108,63,197,0.12);
+  border-color: rgba(30,95,116,0.4);
+  box-shadow: 0 8px 28px rgba(30,95,116,0.12);
   transform: translateY(-3px);
 }
 .ref-card {
-  border: 1.5px solid rgba(108,63,197,0.14);
+  border: 1.5px solid rgba(30,95,116,0.14);
   border-radius: 16px; padding: 20px; background: white;
 }
 .faq-item {
-  border: 1.5px solid rgba(108,63,197,0.14);
+  border: 1.5px solid rgba(30,95,116,0.14);
   border-radius: 16px; overflow: hidden; background: white;
   transition: border-color 0.2s;
 }
-.faq-item:hover { border-color: rgba(108,63,197,0.35); }
+.faq-item:hover { border-color: rgba(30,95,116,0.35); }
 .cta-gradient {
-  background: linear-gradient(135deg, #5730a8 0%, #6c3fc5 40%, #8b23d1 100%);
+  background: linear-gradient(135deg, #163d4e 0%, #1e5f74 40%, #5ca834 100%);
 }

@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 import { useState } from "react";
 import { Copy, RefreshCw } from "lucide-react";
 import toast from "react-hot-toast";
@@ -65,7 +65,7 @@ export default function LoremIpsum() {
           </div>
 
           {/* Controls */}
-          <div className="flex flex-wrap items-center gap-4 mb-6 p-4 rounded-xl border border-[#6c3fc5]/15 bg-[#f8f6ff]">
+          <div className="flex flex-wrap items-center gap-4 mb-6 p-4 rounded-xl border border-[#1e5f74]/15 bg-[#f8f6ff]">
             <div className="flex items-center gap-2">
               <label className="text-sm font-semibold text-slate-700">Generate</label>
               <input
@@ -73,7 +73,7 @@ export default function LoremIpsum() {
                 min={1} max={100}
                 value={count}
                 onChange={(e) => setCount(Math.max(1, Math.min(100, Number(e.target.value))))}
-                className="w-20 border border-[#6c3fc5]/25 rounded-lg px-3 py-1.5 text-sm text-slate-800 outline-none focus:border-[#6c3fc5] focus:ring-2 focus:ring-[#6c3fc5]/10 bg-white"
+                className="w-20 border border-[#1e5f74]/25 rounded-lg px-3 py-1.5 text-sm text-slate-800 outline-none focus:border-[#1e5f74] focus:ring-2 focus:ring-[#1e5f74]/10 bg-white"
               />
             </div>
 
@@ -82,8 +82,8 @@ export default function LoremIpsum() {
                 <button key={t} onClick={() => setType(t)}
                   className={`px-4 py-1.5 rounded-lg text-sm font-medium capitalize border transition-all ${
                     type === t
-                      ? "border-[#6c3fc5] bg-[#6c3fc5] text-white"
-                      : "border-slate-200 bg-white text-slate-600 hover:border-[#6c3fc5]/40"
+                      ? "border-[#1e5f74] bg-[#1e5f74] text-white"
+                      : "border-slate-200 bg-white text-slate-600 hover:border-[#1e5f74]/40"
                   }`}>
                   {t}
                 </button>

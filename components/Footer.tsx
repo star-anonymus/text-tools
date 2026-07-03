@@ -1,9 +1,9 @@
-import { Shield, Zap, Globe } from "lucide-react";
+﻿import { Shield, Zap, Globe } from "lucide-react";
 import TextCraftLogo from "./TextCraftLogo";
 
 export default function Footer() {
   return (
-    <footer className="border-t border-[#6c3fc5]/12 bg-[#f1edf9] py-12 px-6 mt-20">
+    <footer className="border-t border-[#1e5f74]/12 bg-[#eaf6f4] py-12 px-6 mt-20">
       <div className="max-w-6xl mx-auto">
         <div className="grid sm:grid-cols-3 gap-8 mb-10">
           <div>
@@ -22,7 +22,7 @@ export default function Footer() {
                 ["Lorem Ipsum",         "/lorem-ipsum"],
                 ["Whitespace Cleaner",  "/whitespace-cleaner"],
               ].map(([l, h]) => (
-                <li key={h}><a href={h} className="hover:text-[#6c3fc5] transition-colors">{l}</a></li>
+                <li key={h}><a href={h} className="hover:text-[#1e5f74] transition-colors">{l}</a></li>
               ))}
             </ul>
           </div>
@@ -35,20 +35,20 @@ export default function Footer() {
                 ["zap",    "Instant results, no waiting"],
               ] as const).map(([type, t], i) => (
                 <li key={i} className="flex items-start gap-2">
-                  {type === "shield" && <Shield size={14} className="mt-0.5 shrink-0" style={{ color: "#9333ea" }} />}
-                  {type === "globe"  && <Globe  size={14} className="mt-0.5 shrink-0" style={{ color: "#6c3fc5" }} />}
-                  {type === "zap"    && <Zap    size={14} className="mt-0.5 shrink-0" style={{ color: "#6c3fc5" }} />}
+                  {type === "shield" && <Shield size={14} className="mt-0.5 shrink-0" style={{ color: "#5ca834" }} />}
+                  {type === "globe"  && <Globe  size={14} className="mt-0.5 shrink-0" style={{ color: "#1e5f74" }} />}
+                  {type === "zap"    && <Zap    size={14} className="mt-0.5 shrink-0" style={{ color: "#1e5f74" }} />}
                   {t}
                 </li>
               ))}
             </ul>
           </div>
         </div>
-        <div className="border-t border-[#6c3fc5]/12 pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-sm text-slate-400">
+        <div className="border-t border-[#1e5f74]/12 pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-sm text-slate-400">
           <p>© {new Date().getFullYear()} TextCraft. All rights reserved.</p>
           <p className="flex items-center gap-1.5">
-            <Shield size={13} className="text-[#9333ea]" />
-            <span className="text-[#6c3fc5] font-medium">100% client-side</span> — your text never leaves your device
+            <Shield size={13} className="text-[#5ca834]" />
+            <span className="text-[#1e5f74] font-medium">100% client-side</span> — your text never leaves your device
           </p>
         </div>
       </div>
