@@ -95,3 +95,41 @@ body { font-family: var(--font-inter); }
   color: var(--brand-purple);
   border: 1px solid rgba(108,63,197,0.2);
 }
+
+/* === Professional layout additions === */
+.hero-pattern {
+  background-image: radial-gradient(rgba(108,63,197,0.065) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+.step-num {
+  width: 52px; height: 52px; border-radius: 9999px;
+  background: linear-gradient(135deg, #6c3fc5, #9333ea);
+  color: white; font-size: 20px; font-weight: 800;
+  display: flex; align-items: center; justify-content: center;
+  box-shadow: 0 4px 16px rgba(108,63,197,0.35);
+  flex-shrink: 0;
+}
+.persona-card {
+  border: 1.5px solid rgba(108,63,197,0.14);
+  border-radius: 20px; padding: 28px; background: white;
+  transition: all 0.25s;
+  text-align: center;
+}
+.persona-card:hover {
+  border-color: rgba(108,63,197,0.4);
+  box-shadow: 0 8px 28px rgba(108,63,197,0.12);
+  transform: translateY(-3px);
+}
+.ref-card {
+  border: 1.5px solid rgba(108,63,197,0.14);
+  border-radius: 16px; padding: 20px; background: white;
+}
+.faq-item {
+  border: 1.5px solid rgba(108,63,197,0.14);
+  border-radius: 16px; overflow: hidden; background: white;
+  transition: border-color 0.2s;
+}
+.faq-item:hover { border-color: rgba(108,63,197,0.35); }
+.cta-gradient {
+  background: linear-gradient(135deg, #5730a8 0%, #6c3fc5 40%, #8b23d1 100%);
+}
